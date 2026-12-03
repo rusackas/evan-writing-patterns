@@ -318,6 +318,21 @@ right". Either rewrite works: say plainly what you liked, or hedge it to
 "seems right". Evan's own "not quite sure the right move yet" (PR 43964) is a
 different thing, honest uncertainty about his own next step, and stays fine.
 
+## Tell #13: the "One thing before approving..." gate
+
+A stock lead-in that announces a blocker before stating it: "One thing before
+approving...", "One thing before this goes in:", "One thing before I
+approve, though." It reads as an AI review bot, not as a person (Evan,
+2026-12-03, PR 46495). This replaces the 2026-11-18 guidance that preferred
+these forms over their ", though." variants; all of them are out now.
+
+> Draft: "The period counting reads right to me, and thanks for all the boundary cases in the tests.\n\nOne thing before approving... +1 to aminghadersohi's DST thread above"
+> Final: "The period counting LGTM, and thanks for all the boundary cases in the tests.\n\nTempted to approve this, but +1 to aminghadersohi's DST thread above"
+
+Use a human ask instead: "Tempted to approve this, but...", "I'd appreciate it
+if you could resolve...", "Do you have time to address...?", "Would you be
+willing to...?". Same edit swapped "reads right to me" for plain "LGTM".
+
 ## Structural rules distilled
 
 1. Never open with a one-word verdict ("Valid.", "Correct.", "Not

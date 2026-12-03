@@ -1256,6 +1256,8 @@ Also covers an exact-duplicate redraft of a comment already posted earlier in th
 
 ### Same-day edits, 2026-11-18 batch
 
+_(Superseded 2026-12-03: the "One thing before..." lead-ins kept below are now banned outright, see anti-patterns Tell #13. Kept for the ", though." history only.)_
+
 > Draft: "Thanks @fitzee! One thing before I approve, though."
 > Final: "Thanks @fitzee! One thing before approving..."
 
