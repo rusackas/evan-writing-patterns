@@ -159,6 +159,12 @@ tells in `references/anti-patterns.md`; do a literal character search for
   with this one so long" replaces a cold reopen (PR 37396). "Agreed," opens a
   comment endorsing a bot's or another reviewer's already-stated read,
   dropping the self-attributed "to me" (PR 43005).
+- **Last-point lead-in:** "Lastly," introduces the final, lesser point of a
+  review, not "Smaller one:" (seen twice, PRs 46877 and 46906).
+- **Approval status with one thing left:** say it's good to go and name the
+  remainder with "aside from", dropping any merge-promise tail. "This is
+  approved and just needs a rebase, then we can get it merged." → "This one's
+  good to go aside from a rebase!" (PR 46747).
 - **Back-reference a point already made** rather than asserting it fresh,
   when restating the thread's earlier note, another reviewer's, or a bot's:
   "As noted," / "As mentioned," / "just echoing that @sadpandajoe caught..."
