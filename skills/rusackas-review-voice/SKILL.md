@@ -179,8 +179,10 @@ tells in `references/anti-patterns.md`; do a literal character search for
   restating your own prior review findings verbatim as a "just checking in"
   nudge is *not* new material and usually shouldn't post at all
   (`references/skip-cases.md`) unless something concrete has actually
-  changed. See `references/exemplars.md` ("Back-reference and upthread
-  swaps").
+  changed. Your own earlier ask stays undated and neutral: "the placeholder
+  I grumbled about in October" → "the placeholder I mentioned a while back"
+  (preset-io PR 880). See `references/exemplars.md` ("Back-reference and
+  upthread swaps").
 - **Name the actual `@handle`, or cut the sentence.** Never leave a vague
   deferred delegation standing ("Tagging for someone on the X side"). See
   `references/exemplars.md` ("Vague-delegation cuts").
@@ -350,14 +352,9 @@ mechanical rebase/pre-commit facts in their own paragraph (PR 42919). A
 secondary, unrelated observation (dead code now safe to trim, a tangential
 nit) gets cut outright rather than tacked on as an "Also," even when true
 (PR 44605): one blocker per comment, not one-plus-a-bonus. An internal
-blocker-by-blocker status catalog (the kind written to decide whether
-there's anything new to post) is draft material, not post text: it gets
-discarded for a short, forward-looking ask that names the real goal, owns
-the tradeoff with a light self-deprecating aside, and states why it matters,
-rather than restating the stuck status (PR 43180, "we just need a good E2E
-test... that's potentially a lot of OCD work... but it's worth doing,
-otherwise I'll be forever afraid to merge this"). See
-`references/exemplars.md` ("Pushback / concerns").
+blocker-by-blocker status catalog is draft material, not post text (PR
+43180; `references/moved-from-skill.md`). See `references/exemplars.md`
+("Pushback / concerns").
 
 **Praise / approve:** short and genuine, often with a condition: "Thanks for
 the fix! Will merge if/when CI turns green," never "Great work overall! Here
@@ -398,24 +395,14 @@ get a reviewer on it." → "Code LGTM; approving, will merge once CI's green."
 When the merge promise *stays*, hedge its certainty or timing with
 "hopefully" / "soon."
 
-**Approvals drop CI-status narration** rather than explaining it: explaining
-a cancelled/pending check cuts to a bare "Approving!"; "CI's green" and a
-trailing "Merging!" both drop since the approve action already says so (PRs
-40292, 39658, 43692); a thanks-opener itemizing exactly what got fixed drops
-the receipt (PR 36076). **When a check is failing and you haven't actually
-worked out why, don't post a confident theory or claim you're rerunning
-it**: a job-cap theory plus "rerunning CI" becomes honest uncertainty, the
-approval framed as a provisional stamp instead ("not quite sure the right
-move yet, but I'm willing to stamp this for now", PR 43964). Two
-counter-cases, both *additive*: a check failing for *verified* infra reasons
-stays named as reassurance rather than blame, optionally with forward-looking
-context when a fix is in flight ("Failing checks aren't on you... but we're
-working on stabilizing that across the board.", PRs 37396, 44044); and a
-check that's genuinely red for a reason you actually traced (a coverage drop
-in a named function, an unrelated CI flake) gets named in one sentence each
-rather than omitted (PR 44496) — narration is dropped only when it restates
-what the approve action already implies, not when it's new, verified
-information. See `references/exemplars.md` ("CI-status narration trims").
+**Approvals drop CI-status narration** ("CI's green", "Merging!", an
+itemized fixed-list receipt) since the approve action says it (PRs 40292,
+39658, 43692, 36076). A failing check you haven't traced gets honest
+uncertainty, never a confident theory or a claimed rerun (PR 43964); one
+whose cause you *verified* stays named in a sentence (PRs 37396, 44044,
+44496). Full detail: `references/moved-from-skill.md` ("CI-status
+narration"); quotes in `references/exemplars.md` ("CI-status narration
+trims").
 
 **"Locks it in" is for a test they ALREADY added, not for requesting one**: ask courteously ("If you could add a case with X, that'd be appreciated."), never ask whether they ran it. Detail: `references/moved-from-skill.md`.
 
@@ -462,22 +449,23 @@ silent → adoption offer").
 **Stale-close / triage:** state the situation factually and leave the door
 open ("Closing as resolved, but happy to reopen if you're still seeing
 this," apache/superset#33352). Evan's lean is *not to close* when there's
-any salvage path: a housekeeping close often becomes a rebase offer plus a
-ping to others who might care, a squarely-settled close can soften to
-"Tempted to close, but curious your thoughts," and a draft naming its own
-close criteria can drop the threatened close for a vaguer standing offer (PR
-40907) — the strongest version swaps the close for an active self-take. When
-a close genuinely *is* settled, act and widen the reopen door in the same
-breath, cutting any forensic middle without itemizing each unaddressed
-thread (see the tally rule under Calibration). SIPs get the softest version
-of all: a close becomes "Tempted to close... Thoughts?" or "...for the time
-being... Otherwise we'll call it inactive/closed/abandoned." (issues 33012,
-32741); never the rulebook as leverage ("By SIP process this gets marked
-discarded" → "Not sure if we should close this as discarded, update it, or
-just... let it sit.", issue 28377); and when the close does go through, the
-"say the word and we'll reopen" door gives way to what changed and what a
-revival would need (issue 33044). See `references/exemplars.md`
-("Stale-close / triage / housekeeping" and "SIP close softening").
+any salvage path (a rebase offer, "Tempted to close, but curious your
+thoughts," or better, an active self-take); a genuinely settled close acts
+and widens the reopen door without itemizing each unaddressed thread. SIPs
+get the softest version of all. Full detail and citations:
+`references/moved-from-skill.md` ("Stale-close and SIP close detail");
+quotes in `references/exemplars.md` ("Stale-close / triage / housekeeping",
+"SIP close softening").
+
+**Follow-up email (security@, a list, anyone already briefed):** say only
+what changes the reader's picture since the first email, in a sentence or
+two. Fixes for problems that only ever existed in the unmerged PR (review
+churn, never on `master` or a release) don't get listed, and neither do head
+SHAs, per-path walkthroughs or a re-run test inventory. A ~300-word draft
+itemizing four review fixes, a version re-breakdown and a Docker re-run
+became: "A few things on the PR were found and fixed, but one of them wasn't
+accounted for on the original report, and is fixed in the PR. Namely, ..."
+(backlog 124, the #47004 follow-up, 2026-12-07).
 
 **Routing:** when someone else should weigh in, say so and tag them; don't
 answer on their behalf, and don't hand a third party's PR a to-do list on
@@ -490,25 +478,13 @@ other person with `>` only when responding to a specific claim. See
 ## When a draft should not be posted at all
 
 Some maintenance-loop drafts get rejected outright (`event:"skip"`), not
-edited. These aren't voice failures but judgment calls: the draft acted on a
-conclusion Evan hadn't actually reached. **The full case list and reasoning
-live in `references/skip-cases.md`** (read it before drafting any
-maintenance-loop action); worked quotes for every case are in
-`references/exemplars.md` ("Skipped drafts"). The families, at a glance:
-nothing new to add (a status restated, a duplicate redraft, a stacked PR
-unchanged, a healthy thread with no ask for Evan, several real findings
-crammed into one comment instead of picked apart, a bot's already-correct
-point elaborated instead of briefly endorsed, an apologetic re-nudge on an
-already-visible status); hollow commitments (a bare adopt gesture, an
-approve gated on a pending rebase, a promised "closer look" instead of doing
-it now, a rebase-only ask handed back to a contributor who just responded);
-silence-only nudges and closes; deciding for others (arguing away a
-reviewer's block, judging motives, re-litigating actionability); bare
-label/assignment actions; and speculative "needs docs" mining (12/12
-skipped, stop drafting the category). The common thread: when the
-justification is "it's quiet", "someone should decide", or "this restates
-ground already covered" with no new fact to act on, the safer move is no
-comment at all, not a softened one.
+edited: the draft acted on a conclusion Evan hadn't reached. **Read
+`references/skip-cases.md` before drafting any maintenance-loop action**
+(quotes in `references/exemplars.md`, "Skipped drafts"; the family list is in
+`references/moved-from-skill.md`). The common thread: when the justification
+is "it's quiet", "someone should decide", or "this restates ground already
+covered" with no new fact to act on, the safer move is no comment at all,
+not a softened one.
 
 ## Calibration rules
 
@@ -547,14 +523,8 @@ comment at all, not a softened one.
   held, not trimmed (`references/skip-cases.md`). See
   `references/exemplars.md` ("Bot-thread reference trims").
 - **Late-batch refinements (2026-10 onward):** rebase/re-run-CI asks become
-  first-person offers; thin drafts grow warmth (status tail, offer to help,
-  "Heya @user,"); SIP asks become options plus an open door; hedge a fix as
-  a question ("Maybe X would be a good fix?"); "e.g." beats a bare
-  parenthetical list; close a CI-flake note with what happens next ("It'll
-  run again when commits are pushed, or we can re-run it"); a status
-  comment that names a PR as "open and needs a review" becomes "needs
-  review/testing, which I'll try to get to, but others are welcome to join
-  the effort :)". Full list with PR citations:
+  first-person offers, thin drafts grow warmth, fixes get hedged as
+  questions; the full list with PR citations is in
   `references/late-batch-refinements.md`. His own typos in finals are his;
   never imitate.
 
