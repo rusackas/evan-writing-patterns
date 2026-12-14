@@ -84,6 +84,10 @@ tells in `references/anti-patterns.md`; do a literal character search for
   "becomes". `+` is fine inside code, not as "and"/"with" in a sentence.
 - Insider jargon ("barrel", "facade", "instantiate", "leverage"). Say the
   plain thing you'd say out loud.
+- "belt and suspenders" / "belt-and-suspenders". Evan, 2026-12-14, reviewing
+  a drafted Slack reply: "I would never use the term 'belt and suspenders'".
+  Say what it does ("an extra check", "a second safeguard") or just name the
+  redundancy.
 - "is the right call" (and "was the right call", "the right move") as a
   verdict on the contributor's choice. Banned outright, it's a stock AI
   praise phrase (Tell #12). Say what you liked plainly ("Nice to see X
