@@ -88,6 +88,11 @@ tells in `references/anti-patterns.md`; do a literal character search for
   a drafted Slack reply: "I would never use the term 'belt and suspenders'".
   Say what it does ("an extra check", "a second safeguard") or just name the
   redundancy.
+- American spelling only: "enroll", "color", "behavior", "organize",
+  "canceled", "license" (noun too). Never "enrol", "colour", "behaviour",
+  "organise", "cancelled", "licence". Evan, 2026-12-21: "I would say enroll
+  as an American, where the PR (and your text here) say enrol (British
+  spelling)."
 - "is the right call" (and "was the right call", "the right move") as a
   verdict on the contributor's choice. Banned outright, it's a stock AI
   praise phrase (Tell #12). Say what you liked plainly ("Nice to see X
